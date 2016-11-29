@@ -1,4 +1,4 @@
-#Exploring the Homepage
+# Exploring the Homepage
 
 The homepage of the open contracting portal gives an overview of the whole portal. It also provides useful statistics using charts and graphs. The homepage will be your starting page to start exploring the contract related data.
 
