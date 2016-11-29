@@ -44,6 +44,6 @@ From the list of tenders you can click on any tender to view detail information 
 
 ![tender-detail](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/576e54e2911e3f17b68085a5b87fb183/tender-detail.jpeg)
 
-The tender detail page will provide the detail information about the tender like the procuring agency, tender period, tender method etc.
+The tender detail page will provide the detail information about the tender like the procuring agency, tender period, tender method etc. You can click on the name of the procuring agency to view detail information about that agency.
 
 This page will also display if there are any goods/services information and contracts associated with the tender. The information is provided in a list at the bottom of the page. 
