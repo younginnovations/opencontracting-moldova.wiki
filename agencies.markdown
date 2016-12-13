@@ -20,4 +20,17 @@ In the same page, you can scroll down to see top 5 contractors which the procuri
 
 ![Moldova_5](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/18baaf8ca7253b4612d284822ed1f84c/Moldova_5.jpeg)
 
+## Search by Procuring Agencies
 
+Under the **Agencies** tab, you can scroll down to search your desired agency that took part in procuring goods and services. If you know the name of particular procuring agency, you can simply type its name to see the number of tenders, contract and contract value. Or, you can see and sort the agencies name, tenders, contracts and contract values listed as shown in the picture below. 
+
+![Moldova_7](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/9c048ce0cab57dbac793d86579167f6b/Moldova_7.jpeg)
+
+You can also click individual procuring agency tenders, contracts and contract value to see the charts of relevant procurements. 
+
+### Export to CSV
+
+You can also download the data into CSV format by simply clicking the **Export as CSV** seen in right middle part of the page. 
+
+
+![Moldova_8](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/7c71f258196fe30c17cde31ce487face/Moldova_8.jpeg)
