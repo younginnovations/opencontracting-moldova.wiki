@@ -1,6 +1,7 @@
 # Agencies
 
-The **Agencies** are the government bodies that call procures goods and services i.e. the procuring agencies. You can click the **Agencies** in the main navigating menu. 
+The **Agencies** are the government bodies that call to procure goods and services from contractors i.e. the procuring agencies. You can click the **Agencies** in the main navigating menu. 
+
  ![Moldova](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/b69d4a164b87d32a9e639c2eb34c8624/Moldova.jpeg)
 
 
@@ -28,9 +29,11 @@ Under the **Agencies** tab, you can scroll down to search your desired agency th
 
 You can also click individual procuring agency tenders, contracts and contract value to see the charts of relevant procurements. 
 
-### Export to CSV
+### Download data into CSV format
 
-You can also download the data into CSV format by simply clicking the **Export as CSV** seen in right middle part of the page. 
+You can also export the data into CSV format by simply clicking the **Export as CSV** seen in right middle part of the page. 
 
 
 ![Moldova_8](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/7c71f258196fe30c17cde31ce487face/Moldova_8.jpeg)
+
+
