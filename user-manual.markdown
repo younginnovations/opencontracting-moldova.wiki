@@ -7,3 +7,5 @@
 [Viewing Contracts](contracts)
 
 [Viewing Agencies](agencies)
+
+[Viewing Goods/Services/Works](Goods/Services/Works)
