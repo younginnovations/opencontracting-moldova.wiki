@@ -1,3 +1,3 @@
-[User Manual](user-manual)
+[User Manual (en)](user-manual)
 
 [Subscription Module](subscription-module)
