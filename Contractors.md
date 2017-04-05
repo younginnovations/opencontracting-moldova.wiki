@@ -42,6 +42,16 @@ You can also export all the contractors data in a CSV format. To export just cli
 
 You can view detailed information of a contractors by clicking on any contractor from the list. Clicking on a contract will take you to the contractor detail page.
 
+![123](https://cloud.githubusercontent.com/assets/26452302/24702431/702bd946-1a1e-11e7-9f7f-21228d746e16.jpg)
+
+The page gives details on following:
+* No. of contracts
+* Contract value
+* Top 5 procuring agencies
+* Top 5 goods & services procured
+
+### No. of contracts
+
 
 
 
