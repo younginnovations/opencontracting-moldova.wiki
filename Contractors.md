@@ -52,8 +52,24 @@ The page gives details on following:
 
 ### No. of contracts
 
+This allows to get the information on number of contracts issued against the respective contractors with respect to the year issued.
+![a](https://cloud.githubusercontent.com/assets/26452302/24703188/e154d87c-1a21-11e7-9765-7470d3678bac.jpg)
 
+### Contract value
 
+This allows to get the information on value of contract with respect to the year issued in leu.
+
+![b](https://cloud.githubusercontent.com/assets/26452302/24703189/e2cd39ec-1a21-11e7-8fe7-15ee7996c80c.jpg)
+
+### Top 5 procuring agencies
+
+This allows to get the respective procuring agencies with respect to the year who issued contract.
+![c](https://cloud.githubusercontent.com/assets/26452302/24703195/e9690fb0-1a21-11e7-84fa-1b41bc849632.jpg)
+
+### Top 5 goods & services procured
+
+This allows to get the respective goods & services procured with respect to the year who issued contract.
+![d](https://cloud.githubusercontent.com/assets/26452302/24703200/ebed93be-1a21-11e7-8e5d-fa6c98f183e6.jpg)
 
 
 
