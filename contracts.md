@@ -57,3 +57,8 @@ The platform also shows the contract data in [Open Contracting Data Standard(OCD
 ![json-expanded](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/6bdf496381f6604991a16411c36722e3/json-expanded.jpeg)
 
 The Raw JSON can be viewed by clicking on the RAW JSON button.
+
+Commenting
+
+The platform also allows to comment by logging in with facebook/google. 
+![d](https://cloud.githubusercontent.com/assets/26452302/24703719/1868a10c-1a24-11e7-9057-afb0fe5bff42.jpg)
