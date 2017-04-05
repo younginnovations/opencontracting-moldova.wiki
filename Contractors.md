@@ -63,13 +63,29 @@ This allows to get the information on value of contract with respect to the year
 
 ### Top 5 procuring agencies
 
-This allows to get the respective procuring agencies with respect to the year who issued contract.
+This allows to get the respective procuring agencies with respect to the year who issued contract.This can be further seen in terms of count or value. 
 ![c](https://cloud.githubusercontent.com/assets/26452302/24703195/e9690fb0-1a21-11e7-84fa-1b41bc849632.jpg)
 
 ### Top 5 goods & services procured
 
-This allows to get the respective goods & services procured with respect to the year who issued contract.
+This allows to get the respective goods & services procured with respect to the year who issued contract. This can be further seen in terms of count or value. 
 ![d](https://cloud.githubusercontent.com/assets/26452302/24703200/ebed93be-1a21-11e7-8e5d-fa6c98f183e6.jpg)
+
+## Contractor Details
+
+You can view detailed information of a contractor by clicking on any contractor from the list. 
+
+![d](https://cloud.githubusercontent.com/assets/26452302/24703546/5a64c8f2-1a23-11e7-8fb1-81d62e5a5cec.jpg)
+
+Clicking on a contract will take you to the contract detail page.
+
+![11](https://cloud.githubusercontent.com/assets/26452302/24703552/5cc0bbba-1a23-11e7-9c2f-a8e01f103300.jpg)
+
+## Viewing Contract data in OCDS Format
+
+The platform also shows the contract data in Open Contracting Data Standard(OCDS). The data is shown in a JSON structure. A JSON viewer is provided so that each section can be expanded to view it's elements. To expand a section just click the "+" symbol in-front of each section.
+
+![d](https://cloud.githubusercontent.com/assets/26452302/24703628/b2c41f70-1a23-11e7-9bb4-01908e7082d6.jpg)
 
 
 
