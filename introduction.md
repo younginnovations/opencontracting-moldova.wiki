@@ -1,1 +1,1 @@
-[Content to be written]
+User manual for Open Contracting Portal include detailed information on the content of the website - Open Contracting in Moldova and guides you through all the functions mentioned in the website. 
