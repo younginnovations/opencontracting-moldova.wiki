@@ -21,7 +21,7 @@ iv. Contract Value (monetary) in each year
 v. Top 5 Contractors 
 vi. Top 5 procuring agencies 
 
-![moldova_11](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/8ef5ddba6449677d023d3706d2658603/moldova_11.jpeg)
+![moldova_11](https://cloud.githubusercontent.com/assets/20160867/26299765/c196a7be-3efb-11e7-922e-f8ab4585bf41.png)
 
 ## Search by Tender Title
 
