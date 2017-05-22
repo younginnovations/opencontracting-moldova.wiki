@@ -10,7 +10,7 @@ After you click the **Agencies** tab, you can see the total number of procuring 
 ## View Details 
 You can see the details about individual procuring agencies by simply clicking on the label or graph bar.
  
-![Moldova_1](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/89cd7170c2ca28ad69e90f4656edb75f/Moldova_1.jpeg)
+![Moldova_1](https://cloud.githubusercontent.com/assets/20160867/26298688/f56c2fea-3ef7-11e7-9331-ab7eea91e585.png)
 
 After you clicked one of the bars or graphs, you will see graphs of total number of published tenders vs. contract issued of different years provided in different colors. Also, you can see the contract value of different years. 
 
