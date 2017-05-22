@@ -8,4 +8,4 @@ Contract Explorer is located at the bottom of every page. Click on the Contract 
 
 You can also use the contract explorer advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. The search options include Contractor name, Contracting Agency name, contract value, start and end date. When you click on 'Search Contracts' button, it will take you to search result page.
 
-![Search Result](https://cloud.githubusercontent.com/assets/20160867/26294758/d709c678-3ee5-11e7-9217-24fcc67a0ea2.png)
+![Search Result](https://cloud.githubusercontent.com/assets/20160867/26298112/aa033668-3ef5-11e7-8d0f-46a3fc5015d5.png)
