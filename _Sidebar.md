@@ -1,4 +1,4 @@
-* [Index](index)
+* [Index](home)
 * [Introduction](introduction)
 * [Changing Language](language)
 * [Home Page](homepage)
