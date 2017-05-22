@@ -4,8 +4,7 @@ The contracts page gives information on all the contracts which are available in
 
 The contracts page gives an overview of the total number of contracts which are available for viewing in the platform. It also shows the total contracts by year.
 
- ![contracts](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/ae6ebdd144e121a7d5c649b51da30027/contracts.jpeg)
-
+ ![contracts](https://cloud.githubusercontent.com/assets/20160867/26297443/875c6268-3ef2-11e7-95df-87876512d0bd.png)
 ### Viewing Contracts list
 
 This page also shows the list of all contracts available in the system. The data is shown in a tabular format. The following columns are displayed:
