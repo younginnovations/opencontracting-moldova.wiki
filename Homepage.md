@@ -9,12 +9,12 @@ The homepage provides an easy to use search option. The search bar is present on
 ![home-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/572da2c421404adac9171cac1e20d5dd/home-search.jpeg)
 
 
-You can also use the advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. To use advanced search, click on advance-filter just below the search bar. This will open up the advance search options. The search options include Contractor name, Contracting Agency name, contract value range, start and end date. You can start typing and the list will narrow down the options.
+You can also use the advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. To use advanced search, click on advance-filter just below the search bar. This will open up the advance search options (located at the bottom of the page). The search options include Contractor name, Contracting Agency name, contract value, start and end date. You can start typing and the list will narrow down the options.
 
 ![advance-search-trig](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/01ed8d58ea4cd45db88464a9f71a4e4a/advance-search-trig.jpeg)
 
 
-![advance-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/452ad8ab766ad1063e2d29a2dbba66bf/advance-search.jpeg)
+![advance-search](https://cloud.githubusercontent.com/assets/20160867/26294566/75f01d16-3ee4-11e7-83f1-3e3c4b72901a.png)
 
 
 
