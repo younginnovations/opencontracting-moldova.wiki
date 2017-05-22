@@ -4,3 +4,4 @@ The contract explorer of the open contracting portal gives an easier way to sear
 
 ### Using Contract Explorer
 Contract Explorer is located at the bottom of every page. Click on the Contract Explorer bar to open the search block.
+![Contract Explorer]((https://cloud.githubusercontent.com/assets/20160867/26294566/75f01d16-3ee4-11e7-83f1-3e3c4b72901a.png)
