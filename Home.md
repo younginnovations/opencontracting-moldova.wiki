@@ -3,6 +3,8 @@ Welcome to the opencontracting-moldova wiki!
 [Introduction](introduction)
 
 [User Manual (en)](user-manual)
+* [Using Search](search)
+
 * [Introduction](introduction)
 
 * [Exploring the Homepage](homepage-explore)
