@@ -1,7 +1,7 @@
 * [Index](home)
 * [Introduction](introduction)
 * [Changing Language](language)
-* [Using Contract Explorer](search)
+* [Using Contract Explorer](contract-explorer)
 * [Home Page](homepage)
 * [Agencies](agencies)
 * [Contracts](contracts)
