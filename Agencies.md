@@ -15,7 +15,7 @@ You can see the details about individual procuring agencies by simply clicking o
 After you clicked one of the bars or graphs, you will see graphs of total number of published tenders vs. contract issued of different years provided in different colors. Also, you can see the contract value of different years. 
 
 
-![Moldova_3](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/81eead3b68a57c6be6e7bd519e3b48ff/Moldova_3.jpeg)
+![Moldova_3](https://cloud.githubusercontent.com/assets/20160867/26298819/6d129070-3ef8-11e7-861c-11195fc4880e.png)
 
 In the same page, you can scroll down to see top 5 contractors which the procuring agencies carried out procurements from. You can use the sorting options to see top contractors on the basis of year, top contracting value and  top goods and services procured. 
 
