@@ -6,4 +6,4 @@
 * [Contracts](contracts)
 * [Contractors](contractors)
 * [Tenders](tenders)
-* [Subscription](Module)
+* [Subscription Module](subscription-module)
