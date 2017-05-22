@@ -28,7 +28,7 @@ The homepage also provides a comparison and statistics on different criteria. Th
 * Top 5 goods and services procured
 
 
-![home-stats](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/0a0e41964827a676f5a5f9c471e002e2/home-stats.jpeg)
+![home-stats](https://cloud.githubusercontent.com/assets/20160867/26296840/367cc254-3ef0-11e7-8473-f315d7bbe081.png)
 
 
 ## List of Contracts
