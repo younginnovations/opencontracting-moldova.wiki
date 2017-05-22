@@ -10,7 +10,7 @@ The contractors page gives information on all the contractors who are available 
 
 The contractors page gives an overview of the total number of contractors which are available for viewing in the platform. It also provides link within each contractors label or graph bar to view their details. Here,contractors Top 5 contractors can be sorted with respect to year , based on value or based on count.
 
-![11](https://cloud.githubusercontent.com/assets/26452302/24701156/2efcaa54-1a19-11e7-9cda-529c5d40ab99.jpg)
+![contractors](https://cloud.githubusercontent.com/assets/20160867/26299185/a731e75a-3ef9-11e7-87c4-c6398c7fd875.png)
 
 ## Searching Contractors
 
