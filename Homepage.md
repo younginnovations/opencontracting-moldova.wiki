@@ -11,7 +11,7 @@ The homepage provides an easy to use search option. The search bar is present on
 
 You can also use the advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. To use advanced search, click on advance-filter just below the search bar. This will open up the advance search options (located at the bottom of the page). The search options include Contractor name, Contracting Agency name, contract value, start and end date. You can start typing and the list will narrow down the options.
 
-![advance-search-trig](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/01ed8d58ea4cd45db88464a9f71a4e4a/advance-search-trig.jpeg)
+![advance-search-trig](https://cloud.githubusercontent.com/assets/20160867/26298337/99fe0bf2-3ef6-11e7-817f-8fee3f743883.png)
 
 
 ![advance-search](https://cloud.githubusercontent.com/assets/20160867/26294566/75f01d16-3ee4-11e7-83f1-3e3c4b72901a.png)
