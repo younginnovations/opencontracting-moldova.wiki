@@ -2,7 +2,7 @@
 
 The **Agencies** are the government bodies that call to procure goods and services from contractors i.e. the procuring agencies. You can click the **Agencies** in the main navigating menu. 
 
- ![Moldova](https://cloud.githubusercontent.com/assets/20160867/26297114/44776fa2-3ef1-11e7-9475-dff1a850787a.png)
+ ![Moldova](https://cloud.githubusercontent.com/assets/20160867/26298603/a932203a-3ef7-11e7-99a2-d2608ea2ebf5.png)
 
 
 After you click the **Agencies** tab, you can see the total number of procuring agencies available. Also, you can see the list of top 5 procuring agencies of the current year based on value by default. You can use the sorting options provided to see the top 5 procuring agencies from the year 2012 either based on value (monetary value) or based on count (units of procurements carried out). 
