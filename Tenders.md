@@ -4,8 +4,7 @@ The tenders page provides an overview of the tenders that are available in the p
 
 The Tenders page gives a snapshot of all the tenders available in the system. It shows the total number of tenders that are available for viewing. It also shows the total tenders by year.
 
-![tenders](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/6b78fda764463749b8a993b2f65860d9/tenders.jpeg)
-
+![tenders](https://cloud.githubusercontent.com/assets/20160867/26299554/ec175b9c-3efa-11e7-9cb3-63f162bc4ba5.png)
 
 ### Viewing Tenders list
 
