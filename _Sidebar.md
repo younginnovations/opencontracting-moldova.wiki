@@ -1,6 +1,7 @@
 * [Index](home)
 * [Introduction](introduction)
 * [Changing Language](language)
+* [Using Search](search)
 * [Home Page](homepage)
 * [Agencies](agencies)
 * [Contracts](contracts)
