@@ -4,6 +4,6 @@
 * [Home Page](homepage)
 * [Agencies](agencies)
 * [Contracts](contracts)
-* [Contractors](contractor)
+* [Contractors](contractors)
 * [Tenders](tenders)
 * [Subscription](Module)
