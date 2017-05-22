@@ -19,7 +19,7 @@ After you clicked one of the bars or graphs, you will see graphs of total number
 
 In the same page, you can scroll down to see top 5 contractors which the procuring agencies carried out procurements from. You can use the sorting options to see top contractors on the basis of year, top contracting value and  top goods and services procured. 
 
-![Moldova_5](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/18baaf8ca7253b4612d284822ed1f84c/Moldova_5.jpeg)
+![Moldova_5](https://cloud.githubusercontent.com/assets/20160867/26298955/ca7e6892-3ef8-11e7-8210-eb903fb14dec.png)
 
 ## Search by Procuring Agencies
 
