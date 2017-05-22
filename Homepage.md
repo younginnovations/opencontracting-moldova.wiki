@@ -6,7 +6,7 @@ The homepage of the open contracting portal gives an overview of the whole porta
 
 The homepage provides an easy to use search option. The search bar is present on the start of the homepage. To begin your search you can type the search text in the search bar. The search text can include the name of the contractor, the procuring agency or the name of the goods or service. After typing the search text hit enter. After you hit enter you will be redirected to the search results page where the result of your search query is presented in a tabular format.
 
-![home-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/572da2c421404adac9171cac1e20d5dd/home-search.jpeg)
+![home-search](https://cloud.githubusercontent.com/assets/20160867/26298224/22b8d252-3ef6-11e7-993f-5c674b4feff5.png)
 
 
 You can also use the advanced search option. The advanced search provides extra filters which can be used to narrow down your search. This is useful if you already know what you are searching for. To use advanced search, click on advance-filter just below the search bar. This will open up the advance search options (located at the bottom of the page). The search options include Contractor name, Contracting Agency name, contract value, start and end date. You can start typing and the list will narrow down the options.
