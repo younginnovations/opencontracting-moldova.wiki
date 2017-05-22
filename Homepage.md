@@ -28,7 +28,7 @@ The homepage also provides a comparison and statistics on different criteria. Th
 * Top 5 goods and services procured
 
 
-![home-stats](https://cloud.githubusercontent.com/assets/20160867/26296840/367cc254-3ef0-11e7-8473-f315d7bbe081.png)
+![home-stats](https://cloud.githubusercontent.com/assets/20160867/26298529/5f05e424-3ef7-11e7-99e7-3225e4bc17ec.png)
 
 
 ## List of Contracts
