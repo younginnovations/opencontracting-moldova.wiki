@@ -3,7 +3,7 @@
 The contractors page gives information on all the contractors who are available in the platform. The contractors page can be reached by going to Home page and clicking on the "View all contractors" link in the bottom line of Top 5 contractors. 
 
 
-![17523332_1118279378316447_7963747317190213327_n](https://cloud.githubusercontent.com/assets/20160867/26297551/022dfd26-3ef3-11e7-8c62-9cab5c24d501.png)
+![17523332_1118279378316447_7963747317190213327_n](https://cloud.githubusercontent.com/assets/20160867/26299185/a731e75a-3ef9-11e7-87c4-c6398c7fd875.png)
 
 
 ## Viewing Top 5 Contractors
