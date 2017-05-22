@@ -5,7 +5,7 @@ Welcome to the opencontracting-moldova wiki!
 [User Manual (en)](user-manual)
 * [Changing Language](language)
 
-* [Using Contract Explorer](search)
+* [Using Contract Explorer](contract-explorer)
 
 * [Exploring the Homepage](homepage-explore)
 
