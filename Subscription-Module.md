@@ -2,7 +2,7 @@
 High level Process
 1. User subscribes in mailchimp via email 
    - User insert their email address in the subscribe form found on the footer.
-   - Atfer he submits the form a confirmation email is sent to their provided email address.
+   - After he submits the form a confirmation email is sent to their provided email address.
 2. User confirms 
    - User receives a confirmation email to activate their subscription.
    - After activation, user are eligible to receive newsletter from our web portal.
@@ -16,7 +16,7 @@ High level Process
 How the newsletter gets created?
 
 **PreDefined newsletter**
-- The format for newsetter is saved in moldova views.The template can be found in '**resources/views/newsletter/content.blade.php**'.
+- The format for newsletter is saved in moldova views.The template can be found in '**resources/views/newsletter/content.blade.php**'.
 - When user runs the command php artisan newsletter:send the newsletter is send to subscriber.
 
 **Custom newsletter**
