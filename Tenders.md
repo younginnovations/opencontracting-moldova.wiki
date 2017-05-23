@@ -34,7 +34,7 @@ You can also sort the table by clicking on the column heading. It is sorted in a
 
 From the list of tenders you can click on any tender to view detail information about the tender. Clicking on a tender will take you to the tender detail page.
 
-![tender-detail](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/576e54e2911e3f17b68085a5b87fb183/tender-detail.jpeg)
+![tender-detail](https://cloud.githubusercontent.com/assets/20160867/26339015/935e1ffe-3fa4-11e7-9ea7-5c06f78c7144.png)
 
 The tender detail page will provide the detail information about the tender like the procuring agency, tender period, tender method etc. You can click on the name of the procuring agency to view detail information about that agency.
 
