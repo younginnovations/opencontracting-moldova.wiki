@@ -26,17 +26,11 @@ This page also shows the list of all contractors available in the system. The da
 * Tender
 * Scheme
 
-![1111](https://cloud.githubusercontent.com/assets/26452302/24702053/ca711ef4-1a1c-11e7-810f-838651609c79.jpg)
+![1111](https://cloud.githubusercontent.com/assets/20160867/26339194/d5de5c12-3fa5-11e7-8a78-110a3dc88e2d.png)
 
 ## Sorting Contractors
 
 You can also sort the table by clicking on the column heading this can be done with respect to the Contractor's name or  Tender or Scheme 
-
-## Exporting
-
-You can also export all the contractors data in a CSV format. To export just click on the Export as CSV button on the top right of the table. This is useful if you would like to do further analysis of your own or want to use the data in some other ways.
-
-![12](https://cloud.githubusercontent.com/assets/26452302/24702206/8230ad48-1a1d-11e7-9ff5-d18d61905791.jpg)
 
 ## Contractor details
 
