@@ -69,7 +69,7 @@ This allows to get the respective goods & services procured with respect to the 
 
 You can view detailed information of a contractor by clicking on any contractor from the list. 
 
-![d](https://cloud.githubusercontent.com/assets/26452302/24703546/5a64c8f2-1a23-11e7-8fb1-81d62e5a5cec.jpg)
+![d](https://cloud.githubusercontent.com/assets/20160867/26339543/5cbb7c90-3fa8-11e7-84c9-0cc566c2a533.png)
 
 Clicking on a contract will take you to the contract detail page.
 
