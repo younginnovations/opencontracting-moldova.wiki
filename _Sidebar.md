@@ -1,6 +1,7 @@
 * [Index](home)
 * [Introduction](introduction)
 * [Changing Language](language)
+* [Downloading Data](download)
 * [Using Contract Explorer](contract-explorer)
 * [Home Page](homepage)
 * [Agencies](agencies)
@@ -8,4 +9,5 @@
 * [Contractors](contractors)
 * [Tenders](tenders)
 * [Goods/Services/Works](works)
+* [Footer Links](footer)
 * [Subscription Module](subscription-module)
