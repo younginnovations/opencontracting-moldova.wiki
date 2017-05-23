@@ -15,7 +15,7 @@ This page also shows the list of all contracts available in the system. The data
 * Contract End date
 * Amount
 
-![contract-list](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/6639ab6677afd9d2b7fa9971b51233f9/contract-list.jpeg)
+![contract-list](https://cloud.githubusercontent.com/assets/20160867/26338163/b22dddae-3f9d-11e7-87d3-e8cfdaaf95e2.png)
 
 **Searching Contracts**
 
