@@ -35,13 +35,13 @@ The homepage also provides a comparison and statistics on different criteria. Th
 
 Finally the homepage also shows the list of contracts which have been issued.The information is shown in a tabular format. 
 
-![home-list](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/1d6c93911da828b74d6b73129948146b/home-list.jpeg)
-
+![home-list](https://cloud.githubusercontent.com/assets/20160867/26339787/31d88958-3faa-11e7-956e-6becd786c90e.png)
 
 You can also filter the list by typing in a search text in the search bar. The results are automatically filtered as you type.
 
-![home-list-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/7079560be8c0f6944d8782d117b8b0b1/home-list-search.jpeg)
+![home-list-search](https://cloud.githubusercontent.com/assets/20160867/26339808/6550d47a-3faa-11e7-92ce-e35dc8940889.png)
 
 You can also sort the list based on the fields on the column such as, contract id, start date, end date and amount. To sort just click on the column heading that you want to sort by. It will sort in the ascending order. If you click it again it will sort in the descending order.
 
-![home-list-sort](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/bd8f2efeffb095f36c356402a6184d20/home-list-sort.jpeg)
+![home-list-sort](https://cloud.githubusercontent.com/assets/20160867/26339844/a235f2d0-3faa-11e7-8be2-6abebdd5bc00.png)
+
