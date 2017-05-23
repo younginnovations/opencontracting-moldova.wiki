@@ -43,10 +43,9 @@ The contract detail page provided a detailed information about a contract.
 
 The platform also shows the contract data in [Open Contracting Data Standard(OCDS)](http://standard.open-contracting.org/latest/en/). The data is shown in a [JSON](http://www.w3schools.com/js/js_json_intro.asp) structure. A JSON viewer is provided so that each section can be expanded to view it's elements. To expand a section just click the "+" symbol in-front of each section.
 
-![json-collapse](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/cae819077952720f0f19678c60adfceb/json-collapse.jpeg)
+![json-collapse](https://cloud.githubusercontent.com/assets/20160867/26338458/d86bc8bc-3f9f-11e7-8462-db1d0a1c725f.png)
 
-
-![json-expanded](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/6bdf496381f6604991a16411c36722e3/json-expanded.jpeg)
+![json-expanded](https://cloud.githubusercontent.com/assets/20160867/26338469/f164dce6-3f9f-11e7-89e2-e81322c43d93.png)
 
 The Raw JSON can be viewed by clicking on the RAW JSON button.
 
