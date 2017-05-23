@@ -15,6 +15,8 @@ Welcome to the opencontracting-moldova wiki!
 
 * [Viewing Agencies](agencies)
 
+* [Viewing Contractors](contractors)
+
 * [Viewing Goods/Services/Works](works)
 
 [Subscription Module](subscription-module)
