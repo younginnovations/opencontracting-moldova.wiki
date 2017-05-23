@@ -16,7 +16,7 @@ Below the tenders snapshot on the tenders page, there is a list of all the tende
 * Tender Start date
 * Tender End date
 
-![tenders-list](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/a5b58b2eaeddc8ef104eacf16780114a/tenders-list.jpeg)
+![tenders-list](https://cloud.githubusercontent.com/assets/20160867/26338893/8ed85266-3fa3-11e7-8cd9-69815e6c2a95.png)
 
 **Searching Tenders**
 
@@ -29,13 +29,6 @@ You can search through the list of tenders by typing in the search text in the s
 You can also sort the table by clicking on the column heading. It is sorted in ascending order. Clicking it again will sort in the descending order.
 
 ![tender-sort](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/e9739600e497ec3b2573ed31c149b02c/tender-sort.jpeg)
-
-**Exporting**
-
-You can also export all the tender data in a CSV format. To export just click on the Export as CSV button on the top right of the table. This is useful if you would like to do further analysis of your own or want to use the data in some other ways.
-
-
-![tenders_export](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/4788db1df1c7885885bc1366746d3b37/tenders_export.jpeg)
 
 ### Tender detail
 
