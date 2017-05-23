@@ -1,6 +1,5 @@
 # Footer Links
 The footer navigation bar is located at the bottom of the page. It contains some useful links.
-image
 
 ![footer](https://cloud.githubusercontent.com/assets/20160867/26343320/335abaf6-3fbb-11e7-91ec-387d944ab955.png)
 
