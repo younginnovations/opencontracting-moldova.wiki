@@ -48,6 +48,11 @@ The platform also shows the contract data in [Open Contracting Data Standard(OCD
 ![json-expanded](https://cloud.githubusercontent.com/assets/20160867/26338469/f164dce6-3f9f-11e7-89e2-e81322c43d93.png)
 
 The Raw JSON can be viewed by clicking on the RAW JSON button.
+![raw_json](https://cloud.githubusercontent.com/assets/20160867/26344071/1266f230-3fbe-11e7-8a29-669270d5d2c2.png)
+
+The table format can be viewed by clicking on the Table view button
+![table_view](https://cloud.githubusercontent.com/assets/20160867/26344116/3594dc18-3fbe-11e7-8fdf-02ee49c359d0.png)
+
 
 ## Commenting
 
