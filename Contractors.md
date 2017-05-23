@@ -36,7 +36,7 @@ You can also sort the table by clicking on the column heading this can be done w
 
 You can view detailed information of a contractors by clicking on any contractor from the list. Clicking on a contract will take you to the contractor detail page.
 
-![123](https://cloud.githubusercontent.com/assets/26452302/24702431/702bd946-1a1e-11e7-9f7f-21228d746e16.jpg)
+![123](https://cloud.githubusercontent.com/assets/20160867/26339257/7e78a4c2-3fa6-11e7-9469-1040e4cee950.png)
 
 The page gives details on following:
 * No. of contracts
