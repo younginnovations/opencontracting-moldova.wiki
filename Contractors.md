@@ -84,7 +84,7 @@ The platform also shows the contract data in Open Contracting Data Standard(OCDS
 ## Commenting
 
 The platform also allows to comment by logging in with facebook/google.
-![d](https://cloud.githubusercontent.com/assets/26452302/24703719/1868a10c-1a24-11e7-9057-afb0fe5bff42.jpg)
+![d](https://cloud.githubusercontent.com/assets/20160867/26339667/3792d3f4-3fa9-11e7-80d4-43b0744a2cc3.png)
 
 
 
