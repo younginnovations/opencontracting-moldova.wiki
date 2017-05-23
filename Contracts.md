@@ -21,7 +21,7 @@ This page also shows the list of all contracts available in the system. The data
 
 You can search through the list of contracts by typing in the search text in the search bar above the table of data. The results will be automatically filtered as you type. You can search using the name of goods/service being contracted.
 
- ![contracts-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/484a7618fd586c6aed2c11e6600d1edb/contracts-search.jpeg)
+ ![contracts-search](https://cloud.githubusercontent.com/assets/20160867/26338204/f9886b38-3f9d-11e7-8c49-f96e53c01ed7.png)
 
 **Sorting**
 
