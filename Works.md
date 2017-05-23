@@ -11,7 +11,7 @@ When you clicked the link, you can see the the total number and types of goods/s
 ## View Details
 You can see the details about the procured goods/services/works by simply clicking on the label or graph bar.
 
-![Moldova10](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/b18327d14a40df599544b02a74ae9eb9/Moldova10.jpeg)
+![Moldova10](https://cloud.githubusercontent.com/assets/20160867/26338810/eb511d58-3fa2-11e7-9d43-78715f54d610.png)
 
 When you clicked the desired goods/services/works to see the details, you will be navigated to a page where you can see the following details regarding it:
 i. Total number of contracts that took place in respect to such goods/services/works
