@@ -19,4 +19,8 @@ Welcome to the opencontracting-moldova wiki!
 
 * [Viewing Goods/Services/Works](works)
 
+* [Downloading Data](download)
+
+* [Footer Links](footer)
+
 [Subscription Module](subscription-module)
