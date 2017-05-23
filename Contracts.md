@@ -27,14 +27,7 @@ You can search through the list of contracts by typing in the search text in the
 
 You can also sort the table by clicking on the column heading. It is sorted in ascending order. Clicking it again will sort in the descending order.
 
-![contracts-sort](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/3ef9c9cac06d9773fbad9aeb575bf369/contracts-sort.jpeg)
-
-**Exporting**
-
-You can also export all the tender data in a CSV format. To export just click on the Export as CSV button on the top right of the table. This is useful if you would like to do further analysis of your own or want to use the data in some other ways.
-
-
-![contracts-export](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/38b4c787691c061dea6cf19921b2f3cb/contracts-export.jpeg)
+![contracts-sort](https://cloud.githubusercontent.com/assets/20160867/26338252/5026bff8-3f9e-11e7-92a8-b632fec4933e.png)
 
 ### Contract Details
 
