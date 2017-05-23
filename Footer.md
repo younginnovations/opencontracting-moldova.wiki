@@ -16,6 +16,8 @@ Provide the links to download the data in JSON and CSV. [Visit here](download) f
 
 ### Contact
 This page provides the information to contact the procurement agency
+![contact](https://cloud.githubusercontent.com/assets/20160867/26343488/e3a175a8-3fbb-11e7-99d9-33625195425f.png)
+
 
 ### Help
 The help page contains user manual for this portal.
