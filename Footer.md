@@ -2,11 +2,14 @@
 The footer navigation bar is located at the bottom of the page. It contains some useful links.
 image
 
+![footer](https://cloud.githubusercontent.com/assets/20160867/26343320/335abaf6-3fbb-11e7-91ec-387d944ab955.png)
+
 ### Share
 The share options are located at the bottom of each page. You can this options to share the page on social media like Twitter, Facebook, Google+, Linkedin, or email to your friend.
+![share](https://cloud.githubusercontent.com/assets/20160867/26343341/5b447912-3fbb-11e7-8865-78ed8374c9cd.png)
 
 ### About
-About page provides detail about this protal
+About page provides detail about this portal.
 
 ### Downloads
 Provide the links to download the data in JSON and CSV. [Visit here](download) for more details.
