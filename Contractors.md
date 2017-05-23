@@ -58,7 +58,7 @@ This allows to get the information on value of contract with respect to the year
 ### Top 5 procuring agencies
 
 This allows to get the respective procuring agencies with respect to the year who issued contract.This can be further seen in terms of count or value. 
-![c](https://cloud.githubusercontent.com/assets/26452302/24703195/e9690fb0-1a21-11e7-84fa-1b41bc849632.jpg)
+![c](https://cloud.githubusercontent.com/assets/20160867/26339425/84582498-3fa7-11e7-8055-fe1e1baba0ad.png)
 
 ### Top 5 goods & services procured
 
