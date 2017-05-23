@@ -28,7 +28,7 @@ You can search through the list of tenders by typing in the search text in the s
 
 You can also sort the table by clicking on the column heading. It is sorted in ascending order. Clicking it again will sort in the descending order.
 
-![tender-sort](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/e9739600e497ec3b2573ed31c149b02c/tender-sort.jpeg)
+![tender-sort](https://cloud.githubusercontent.com/assets/20160867/26338980/3535c3aa-3fa4-11e7-9830-ee11d40aa95d.png)
 
 ### Tender detail
 
