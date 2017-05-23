@@ -63,7 +63,7 @@ This allows to get the respective procuring agencies with respect to the year wh
 ### Top 5 goods & services procured
 
 This allows to get the respective goods & services procured with respect to the year who issued contract. This can be further seen in terms of count or value. 
-![d](https://cloud.githubusercontent.com/assets/26452302/24703200/ebed93be-1a21-11e7-8e5d-fa6c98f183e6.jpg)
+![d](https://cloud.githubusercontent.com/assets/20160867/26339470/e097928e-3fa7-11e7-83e1-d38501f32cde.png)
 
 ## Contractor Details
 
