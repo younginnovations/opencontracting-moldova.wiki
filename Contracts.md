@@ -52,4 +52,4 @@ The Raw JSON can be viewed by clicking on the RAW JSON button.
 ## Commenting
 
 The platform also allows to comment by logging in with facebook/google. 
-![d](https://cloud.githubusercontent.com/assets/26452302/24703719/1868a10c-1a24-11e7-9057-afb0fe5bff42.jpg)
+![d](https://cloud.githubusercontent.com/assets/20160867/26338568/af61a54e-3fa0-11e7-9001-93c5f7b733dc.png)
