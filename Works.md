@@ -28,12 +28,13 @@ vi. Top 5 procuring agencies
 Under the same tab, you can scroll down to search particular tender that took place. If you know the name of particular procuring agency, you can simply type its name to see the Common Procurement Vocabulary (CPV) Code and Scheme. 
 
 When you clicked a particular contract, it again takes you to see the details related to such tender as:
- i. Total number of contracts that took place in respect to such goods/services/works
-ii. Total Contract Amount
-iii. Number of contracts in each year
-iv. Contract Value (monetary) in each year
-v. Top 5 Contractors 
-vi. Top 5 procuring agencies 
+1. Total number of contracts that took place in respect to such goods/services/works
+2. Total Contract Amount
+3. Number of contracts in each year
+4. Contract Value (monetary) in each year
+5. Top 5 Contractors 
+6. Top 5 procuring agencies 
 
 
-![Moldova_12](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/2ca111109f0b97534dadf72452328681/Moldova_12.jpeg)
+![Moldova_12](https://cloud.githubusercontent.com/assets/20160867/26338731/1c942ff0-3fa2-11e7-97ab-269138e34a2b.png)
+
