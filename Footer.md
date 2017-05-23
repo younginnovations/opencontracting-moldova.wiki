@@ -15,5 +15,10 @@ Provide the links to download the data in JSON and CSV. [Visit here](download) f
 This page provides the information to contact the procurement agency
 
 ### Help
+The help page 
+
 ### Github
+Link to github repository, the source code of this portal can be downloaded and viewed here.
+
 ### Subscribe
+For news letter subscription. [Visit here](subscription-module) for more detail.
