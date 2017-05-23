@@ -4,6 +4,6 @@ The download option allows you to download the data in JSON and CSV format. Down
 
 Once you click the link, you will reach to this page.
 
-![data_download](https://cloud.githubusercontent.com/assets/20160867/26340428/fba3b96c-3fad-11e7-9e44-a94b9e12e1ea.png)
+![data_download](https://cloud.githubusercontent.com/assets/20160867/26340485/596a1adc-3fae-11e7-9d39-ae7c67bfd851.png)
 
 Simply, click on the link to download the data in your desired format.
