@@ -10,6 +10,7 @@ The share options are located at the bottom of each page. You can this options t
 
 ### About
 About page provides detail about this portal.
+![about](https://cloud.githubusercontent.com/assets/20160867/26343818/290345e4-3fbd-11e7-9392-6c6cef9bec5a.png)
 
 ### Downloads
 Provide the links to download the data in JSON and CSV. [Visit here](download) for more details.
@@ -20,7 +21,7 @@ This page provides the information to contact the procurement agency
 
 
 ### Help
-The help page contains user manual for this portal.
+This link contains user manual for this portal.
 
 ### Github
 Link to github repository, the source code of this portal can be downloaded and viewed here.
