@@ -53,7 +53,7 @@ This allows to get the information on number of contracts issued against the res
 
 This allows to get the information on value of contract with respect to the year issued in leu.
 
-![b](https://cloud.githubusercontent.com/assets/26452302/24703189/e2cd39ec-1a21-11e7-8fe7-15ee7996c80c.jpg)
+![b](https://cloud.githubusercontent.com/assets/20160867/26339366/33427f2c-3fa7-11e7-8429-3944bb46116e.png)
 
 ### Top 5 procuring agencies
 
