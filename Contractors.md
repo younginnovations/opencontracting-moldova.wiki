@@ -16,7 +16,7 @@ The contractors page gives an overview of the total number of contractors which 
 
 You can search through the list of contractors by typing in the search text in the search bar above the table of data. The results will be automatically filtered as you type. You can search using the name of contractor.
 
-![111111](https://cloud.githubusercontent.com/assets/26452302/24702040/bb4b2816-1a1c-11e7-9f7d-fb7cc48b95c0.jpg)
+![111111](https://cloud.githubusercontent.com/assets/20160867/26339121/43d1b1ca-3fa5-11e7-891c-3480a2d0546a.png)
 
 ## Viewing Contractors List
 
