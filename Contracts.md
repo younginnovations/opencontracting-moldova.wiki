@@ -34,7 +34,7 @@ You can also sort the table by clicking on the column heading. It is sorted in a
 You can view detailed information of a contract by clicking on any contract from the list. Clicking on a contract will take you to the contract detail page.
 
 
-![contract-details](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/703b86ee9fc4a0e009b4f84a06816bc2/contract-details.jpeg)
+![contract-details](https://cloud.githubusercontent.com/assets/20160867/26338351/0fe688be-3f9f-11e7-98ee-74b1a24deef8.png)
 
 
 The contract detail page provided a detailed information about a contract. 
