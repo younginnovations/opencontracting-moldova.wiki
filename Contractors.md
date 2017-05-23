@@ -79,7 +79,7 @@ Clicking on a contract will take you to the contract detail page.
 
 The platform also shows the contract data in Open Contracting Data Standard(OCDS). The data is shown in a JSON structure. A JSON viewer is provided so that each section can be expanded to view it's elements. To expand a section just click the "+" symbol in-front of each section.
 
-![d](https://cloud.githubusercontent.com/assets/26452302/24703628/b2c41f70-1a23-11e7-9bb4-01908e7082d6.jpg)
+![d](https://cloud.githubusercontent.com/assets/20160867/26339710/94281f5c-3fa9-11e7-8a97-d23889c5e5a5.png)
 
 ## Commenting
 
