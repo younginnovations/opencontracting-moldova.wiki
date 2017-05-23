@@ -22,7 +22,7 @@ Below the tenders snapshot on the tenders page, there is a list of all the tende
 
 You can search through the list of tenders by typing in the search text in the search bar above the table of data. The results will be automatically filtered as you type. You can search using the tender title.
 
-![tender-search](http://gitlab.yipl.com.np/web-apps/moldova_ocds/uploads/c0f441fbca4f21d18e063df27454df85/tender-search.jpeg)
+![tender-search](https://cloud.githubusercontent.com/assets/20160867/26338923/d7bfb190-3fa3-11e7-9754-511b5da33bd6.png)
 
 **Sorting**
 
