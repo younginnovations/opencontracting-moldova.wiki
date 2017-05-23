@@ -47,7 +47,7 @@ The page gives details on following:
 ### No. of contracts
 
 This allows to get the information on number of contracts issued against the respective contractors with respect to the year issued.
-![a](https://cloud.githubusercontent.com/assets/26452302/24703188/e154d87c-1a21-11e7-9765-7470d3678bac.jpg)
+![a](https://cloud.githubusercontent.com/assets/20160867/26339322/e39a2286-3fa6-11e7-809c-568e0fa7127c.png)
 
 ### Contract value
 
