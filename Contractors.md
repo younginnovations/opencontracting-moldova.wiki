@@ -73,7 +73,7 @@ You can view detailed information of a contractor by clicking on any contractor 
 
 Clicking on a contract will take you to the contract detail page.
 
-![11]](https://cloud.githubusercontent.com/assets/20160867/26339602/c47ef0a0-3fa8-11e7-9d94-74d20da0a7ac.png)
+![11](https://cloud.githubusercontent.com/assets/20160867/26339602/c47ef0a0-3fa8-11e7-9d94-74d20da0a7ac.png)
 
 ## Viewing Contract data in OCDS Format
 
