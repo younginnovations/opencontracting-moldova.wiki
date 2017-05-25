@@ -31,7 +31,7 @@ You can also sort the table by clicking on the column heading. It is sorted in a
 
 ### Contract Details
 
-You can view detailed information of a contract by clicking on any contract from the list. Clicking on a contract will take you to the contract detail page.
+You can view detailed information of a contract by clicking on any contract from the list. Clicking on a contract takes you to the contract details page.
 
 
 ![contract-details](https://cloud.githubusercontent.com/assets/20160867/26338351/0fe688be-3f9f-11e7-98ee-74b1a24deef8.png)
