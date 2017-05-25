@@ -8,6 +8,6 @@ Once you click the link, you will reach to this page.
 
 Simply, click on the link to download the data in your desired format.
 
-In JSON Downloads, Overall releases provides the links to view the releases from year 2012 to 2017. And releases for particular year provides the detail of all the contracts with in the year.
+In JSON Downloads, Overall Releases provides the links to view the releases from year 2012 to 2017. And releases for particular year provides the detail of all the contracts with in the year.
 
 In CSV Downloads, individual CSV file for Contracts, Tenders, Procuring Agencies, Contractors, Goods and services can be downloaded.
