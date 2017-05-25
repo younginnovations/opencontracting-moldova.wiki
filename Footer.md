@@ -8,7 +8,7 @@ The share options are located at the bottom of each page. You can use this optio
 ![share](https://cloud.githubusercontent.com/assets/20160867/26343341/5b447912-3fbb-11e7-8865-78ed8374c9cd.png)
 
 ### About
-About page provides detail about this portal.
+About page provides details about this portal.
 ![about](https://cloud.githubusercontent.com/assets/20160867/26343818/290345e4-3fbd-11e7-9392-6c6cef9bec5a.png)
 
 ### Downloads
@@ -20,12 +20,12 @@ This page provides the information to contact the procurement agency
 
 
 ### Help
-This link contains user manual for this portal.
+This link contains the User Manual for this portal.
 
 ### Github
 Link to github repository, the source code of this portal can be downloaded and viewed here.
 
 ### Subscribe
-For news letter subscription. [Visit here](subscription-module) for more detail.
+For newsletter subscription. [Visit here](subscription-module) for more details.
 
-![suscription](https://cloud.githubusercontent.com/assets/20160867/26343405/9c119448-3fbb-11e7-8fdf-1f13372112e1.png)
+![subscription](https://cloud.githubusercontent.com/assets/20160867/26343405/9c119448-3fbb-11e7-8fdf-1f13372112e1.png)
