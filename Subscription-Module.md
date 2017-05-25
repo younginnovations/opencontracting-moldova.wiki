@@ -1,11 +1,11 @@
 
 High level Process
 1. User subscribes in mailchimp via email 
-   - User insert their email address in the subscribe form found on the footer.
-   - After he submits the form a confirmation email is sent to their provided email address.
+   - User inserts her/his email address in the subscribe form found at the footer.
+   - After the user submits the form, a confirmation email is sent to her/his provided email address.
 2. User confirms 
-   - User receives a confirmation email to activate their subscription.
-   - After activation, user are eligible to receive newsletter from our web portal.
+   - User receives a confirmation email to activate her/his subscription.
+   - After activation, the user is eligible to receive newsletter from the web-portal.
 3. Admin runs the script
    - Newsletter can have a pre-defined or a custom template(described below).
    - A newsletter contains details about tenders, contracts, contractors and goods and services.
