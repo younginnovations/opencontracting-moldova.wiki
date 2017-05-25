@@ -1,5 +1,5 @@
 # Viewing Contractors
-The contractors page gives an overview of the total number of contractors which are available for viewing in the platform. It also provides link within each contractors label or graph bar to view their details. Here,contractors Top 5 contractors can be sorted with respect to year , based on value or based on count.
+The contractors page gives an overview of the total number of contractors that are available for viewing in the platform. It also provides links within each contractors labels or graph bar to view their details. Here, Top 5 contractors can be sorted with respect to year , based on value or based on count.
 
 ![contractors](https://cloud.githubusercontent.com/assets/20160867/26299294/1125b48e-3efa-11e7-825a-7730c60e3666.png)
 
@@ -51,7 +51,7 @@ This allows to get the information on number of contracts issued against the res
 
 ### Contract value
 
-This allows to get the information on value of contract with respect to the year issued in leu.
+This allows you to get the information on value of contract with respect to the year issued in leu.
 
 ![b](https://cloud.githubusercontent.com/assets/20160867/26339366/33427f2c-3fa7-11e7-8429-3944bb46116e.png)
 
