@@ -1,10 +1,10 @@
 # Exploring the Homepage
 
-The homepage of the open contracting portal gives an overview of the whole portal. It also provides useful statistics using charts and graphs. The homepage will be your starting page to start exploring the contract related data.
+The homepage of the open contracting portal gives an overview of the entire portal. It also provides useful statistics using charts and graphs. The homepage will be your starting page to start exploring the contract related data.
 
 ## Using the homepage search
 
-The homepage provides an easy to use search option. The search bar is present on the start of the homepage. To begin your search you can type the search text in the search bar. The search text can include the name of the contractor, the procuring agency or the name of the goods or service. After typing the search text hit enter. After you hit enter you will be redirected to the search results page where the result of your search query is presented in a tabular format.
+The homepage provides an easy to use search options. The search bar is present on the start of the homepage. To begin with your search, simply type the search text in the search bar. The search text can include the name of the contractor, the procuring agency or the name of the goods or service. After typing the search text hit enter. After you hit enter, you will be redirected to the search results page where the result of your search query is displayed in a tabular format.
 
 ![home-search](https://cloud.githubusercontent.com/assets/20160867/26298224/22b8d252-3ef6-11e7-993f-5c674b4feff5.png)
 
@@ -20,7 +20,7 @@ You can also use the advanced search option. The advanced search provides extra 
 
 ## Stats and Comparisons
 
-The homepage also provides a comparison and statistics on different criteria. The starts are presented as graphs and charts. The visualizations are interactive and you can change some of the variable such as year and the field on which the values are based. Some of the comparisons that are provided are:
+The homepage also provides comparisons and statistics on different criteria. The stats exist as graphs and charts. The visualizations are interactive and you can change some of the variable such as year and the field on which the values are based. Some of the comparisons that are provided are:
 
 * Tenders published Vs. Contracts issued
 * Top 5 procuring agencies
@@ -33,7 +33,7 @@ The homepage also provides a comparison and statistics on different criteria. Th
 
 ## List of Contracts
 
-Finally the homepage also shows the list of contracts which have been issued.The information is shown in a tabular format. 
+Finally, the homepage also shows the list of contracts that have been issued.The information is shown in a tabular format. 
 
 ![home-list](https://cloud.githubusercontent.com/assets/20160867/26339787/31d88958-3faa-11e7-956e-6becd786c90e.png)
 
@@ -41,7 +41,7 @@ You can also filter the list by typing in a search text in the search bar. The r
 
 ![home-list-search](https://cloud.githubusercontent.com/assets/20160867/26339808/6550d47a-3faa-11e7-92ce-e35dc8940889.png)
 
-You can also sort the list based on the fields on the column such as, contract id, start date, end date and amount. To sort just click on the column heading that you want to sort by. It will sort in the ascending order. If you click it again it will sort in the descending order.
+You can also sort the list based on the fields on the column such as, contract id, start date, end date and amount. In order to sort, just click on the column heading that you want to sort by. It will sort the list in the ascending order. If you clicked it again, it will sort in the descending order.
 
 ![home-list-sort](https://cloud.githubusercontent.com/assets/20160867/26339844/a235f2d0-3faa-11e7-8be2-6abebdd5bc00.png)
 
