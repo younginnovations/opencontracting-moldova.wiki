@@ -2,7 +2,7 @@
 
 * [Using Contract Explorer](contract-explorer)
 
-* [Exploring the Homepage](homepage-explore)
+* [Exploring the Homepage](homepage)
 
 * [Viewing Tenders](tenders)
 
