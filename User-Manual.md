@@ -1,11 +1,19 @@
-[Introduction](introduction)
+* [Changing Language](language)
 
-[Exploring the Homepage](homepage-explore)
+* [Using Contract Explorer](contract-explorer)
 
-[Viewing Tenders](tenders)
+* [Exploring the Homepage](homepage-explore)
 
-[Viewing Contracts](contracts)
+* [Viewing Tenders](tenders)
 
-[Viewing Agencies](agencies)
+* [Viewing Contracts](contracts)
 
-[Viewing Goods/Services/Works](works)
+* [Viewing Agencies](agencies)
+
+* [Viewing Contractors](contractors)
+
+* [Viewing Goods/Services/Works](works)
+
+* [Downloading Data](download)
+
+* [Footer Links](footer)
