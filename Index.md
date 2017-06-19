@@ -3,7 +3,7 @@
 [User Manual (en)](user-manual)
 * [Introduction](introduction)
 
-* [Exploring the Homepage](homepage-explore)
+* [Exploring the Homepage](homepage)
 
 * [Viewing Tenders](tenders)
 
