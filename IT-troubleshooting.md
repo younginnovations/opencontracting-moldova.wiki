@@ -4,6 +4,4 @@ Admin Section
 
 * [Importing Data](importing-data)
 
-* [Exporting Data](exporting-data)
-
 * [Server Monitoring](server-monitoring)
