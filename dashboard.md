@@ -11,10 +11,10 @@ The dashboard of the open contracting portal gives an option to download the ent
 
 ![dashboard_detail](https://user-images.githubusercontent.com/20160867/27277828-4a228a6c-54ff-11e7-81c4-d5c2af90375d.png)
 
-
+### Downloading Data
+The entire data of this portal can be downloaded in json format by clicking on 'Import data now' button. You can see the import status of the data by clicking on 'import status' below the 'Import data now' button.
 
 ![csv_import](https://user-images.githubusercontent.com/20160867/27277851-60359632-54ff-11e7-8fed-a6f1b20e13a2.png)
-
 
 
 
