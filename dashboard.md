@@ -16,7 +16,14 @@ The entire data of this portal can be downloaded in json format by clicking on '
 
 ![csv_import](https://user-images.githubusercontent.com/20160867/27277851-60359632-54ff-11e7-8fed-a6f1b20e13a2.png)
 
+### Importing Data
+* Company Details
+You can upload the company details from this section. The data should be in excel format.
 
+* Blacklist Contractors
+You can upload the blacklist contractors from this section. The data should be also in excel format
+
+Detail guide for importing company details and blacklist contractors, can be found [here](importing-data)
 
 ![importing-data](https://user-images.githubusercontent.com/20160867/27277625-8d71fd94-54fe-11e7-8b01-7957b4b77db4.png)
 
