@@ -1,4 +1,4 @@
-Dashboard
+Admin Section
 
 * [Exploring the Dashboard](dashboard)
 
@@ -6,5 +6,4 @@ Dashboard
 
 * [Exporting Data](exporting-data)
 
-
-[Server Monitoring](server-monitoring)
+* [Server Monitoring](server-monitoring)
