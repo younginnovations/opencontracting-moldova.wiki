@@ -1,5 +1,3 @@
-#IT-Troubleshooting guide
-
 Dashboard
 
 * [Exploring the Dashboard](dashboard)
