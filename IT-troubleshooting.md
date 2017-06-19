@@ -1,6 +1,6 @@
-IT-Troubleshooting guide
+##IT-Troubleshooting guide
 
-[Dashboard]
+Dashboard
 
 * [Exploring the Dashboard](dashboard)
 
